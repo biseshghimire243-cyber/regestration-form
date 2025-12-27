@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bishesh Education Foundation Official Website">
+    <title align="center">Bishesh Education Foundation</title>
+    <style>
+        /* General styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff7e5f, #feb47b);
+            padding: 20px 0;
+            color: white;
+            text-align: center;
+        }
+
+        header .logo h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Home Section */
+        #home {
+            background-image: url('college-building.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        #home h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        #home p {
+            font-size: 20px;
+            margin-top: 0;
+        }
+
+        /* About Section */
+        #about {
+            padding: 40px 20px;
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        #about h2 {
+            color: #ff7e5f;
+        }
+
+        #about p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* Services Section */
+        #services {
+            padding: 40px 20px;
+            background-color: #fffbf1;
+        }
+
+        #services h2 {
+            color: #ff7e5f;
+        }
+
+        #services ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        #services ul li {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        /* Contact Section */
+        #contact {
+            padding: 40px 20px;
+            background-color: #ffffff;
+        }
+
+        #contact h2 {
+            color: #ff7e5f;
+        }
+
+        #contact p {
+            font-size: 18px;
+        }
+
+        #contact address p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        form input, form textarea, form button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        form button {
+            background-color: #ff7e5f;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #feb47b;
+        }
+
+        /* Footer Section */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h1>Bishesh Education Foundation</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section with College Image -->
+    <section id="home">
+        <div class="container">
+            <h2>Welcome to Bishesh Education Foundation</h2>
+            <p>Your path to a brighter future starts here. Join us in making education accessible to all.</p>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Bishesh Education Foundation is dedicated to providing high-quality education to underprivileged individuals. Through scholarships, mentorship, and community programs, we aim to break the barriers to learning and empower the youth.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Scholarships for deserving students</li>
+                <li>Free educational workshops and seminars</li>
+                <li>Online learning resources and support</li>
+                <li>Community outreach and educational programs</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or would like to collaborate, reach out to us below:</p>
+            <address>
+                <p>Email: <a href="mailto:info@bisheshfoundation.org">info@bisheshfoundation.org</a></p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Address: 123 Education Lane, Knowledge City, Country</p>
+            </address>
+
+            <!-- Contact Form -->
+            <form action="submit_contact_form.php" method="post">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Bishesh Education Foundation. All Rights Re
